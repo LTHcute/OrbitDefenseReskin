@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 34b4217584679464dbe736fbf7b75a45
+timeCreated: 1455424319
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Animations/UI/GameOverOut.anim
+  uploadId: 195936

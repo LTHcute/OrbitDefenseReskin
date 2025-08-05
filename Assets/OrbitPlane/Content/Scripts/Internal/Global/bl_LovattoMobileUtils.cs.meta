@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 26121d4039745e84092b84c598eff264
+timeCreated: 1454303233
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Scripts/Internal/Global/bl_LovattoMobileUtils.cs
+  uploadId: 195936

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b500826d27ca63d40b4fd879d1d29b56
+timeCreated: 1455424070
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Animations/UI/GameOver.anim
+  uploadId: 195936

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 62bb9e3e96f02444c9ee5d38dd39c894
+timeCreated: 1455343879
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Prefabs/Enemys/Enemy 3.prefab
+  uploadId: 195936

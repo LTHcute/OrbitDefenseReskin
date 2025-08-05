@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 5167fbcc7fffc42f08772d76479e90b4
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Prefabs/Particles/Boom.prefab
+  uploadId: 195936

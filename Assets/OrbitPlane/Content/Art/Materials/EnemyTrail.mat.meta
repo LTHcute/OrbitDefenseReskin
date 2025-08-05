@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b8ff8defa733b0b4b99067e710351984
+timeCreated: 1455308908
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Materials/EnemyTrail.mat
+  uploadId: 195936

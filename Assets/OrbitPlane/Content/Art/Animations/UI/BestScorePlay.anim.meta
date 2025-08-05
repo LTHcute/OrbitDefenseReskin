@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6ac26c3970a392c4c960f32b3e51f7fd
+timeCreated: 1455416340
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Animations/UI/BestScorePlay.anim
+  uploadId: 195936

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 373b3fce73de057468dd713b1e405603
+timeCreated: 1455329204
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Shaders/Outline2D.shader
+  uploadId: 195936

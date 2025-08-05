@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: be9e946d2a3820645881c908fe8bbaed
+timeCreated: 1455420877
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Animations/UI/planethit.anim
+  uploadId: 195936

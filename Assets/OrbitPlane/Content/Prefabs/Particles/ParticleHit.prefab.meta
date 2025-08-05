@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1d95e844a1a0b574c9139fda16732a9a
+timeCreated: 1455335802
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Prefabs/Particles/ParticleHit.prefab
+  uploadId: 195936

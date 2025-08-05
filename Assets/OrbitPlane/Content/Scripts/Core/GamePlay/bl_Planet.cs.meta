@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: a903072e7d8e30e49b5b64b9502f88de
+timeCreated: 1455381360
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Scripts/Core/GamePlay/bl_Planet.cs
+  uploadId: 195936

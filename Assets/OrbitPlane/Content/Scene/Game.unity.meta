@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ff025011f0af6b14aa3b922c140206d2
+timeCreated: 1455297623
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Scene/Game.unity
+  uploadId: 195936

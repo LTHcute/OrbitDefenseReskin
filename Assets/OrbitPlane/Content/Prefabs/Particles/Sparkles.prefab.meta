@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7df2c6bf4e3c894409000ac5e746e7b7
+timeCreated: 1455345063
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Prefabs/Particles/Sparkles.prefab
+  uploadId: 195936

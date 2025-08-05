@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 49137ba0e1bd9494e94406db4b31936b
+timeCreated: 1455505691
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 62309
+  packageName: Orbit Defense Game Template
+  packageVersion: 1.0.7
+  assetPath: Assets/OrbitPlane/Content/Art/Animations/UI/FloatingText.anim
+  uploadId: 195936
