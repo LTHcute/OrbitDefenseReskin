@@ -1,6 +1,8 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
-
+using TMPro;
+using System.Collections;
+using UniPay;
 public class bl_GameManager : Singleton<bl_GameManager>
 {
     [HideInInspector] public bool isPlaying = false;
@@ -14,8 +16,12 @@ public class bl_GameManager : Singleton<bl_GameManager>
     [SerializeField] private GameObject PlayButton;
     [SerializeField] private Button[] PlayServiceButtons;
     [SerializeField] private GameObject[] ExtraDefenses;
+    public GameObject mainMenu;
+    public GameObject canvasPlayer;
     public Transform FloatingParent;
-
+    public TextMeshProUGUI playCount;
+    public GameObject notifications;
+    public GameObject store;
     [Header("Backgrounds")]
     [SerializeField] private SpriteRenderer BackgroundRender;
     [SerializeField] private Color[] BackgroundsColors;
@@ -24,6 +30,7 @@ public class bl_GameManager : Singleton<bl_GameManager>
 
     void Start()
     {
+        playCount.text = DBManager.GetCurrency("energy").ToString();
         LoadSettings();
         foreach (Button b in PlayServiceButtons)
         {
@@ -34,14 +41,19 @@ public class bl_GameManager : Singleton<bl_GameManager>
      //   ChangeBackground();
     }
 
+
+    void Update()
+    {
+        playCount.text = DBManager.GetCurrency("energy").ToString();
+    }
     void LoadSettings()
     {
-        audioOn = bl_Utils.PlayerPrefsX.GetBool(KeyMaster.AudioEnable, true);
-        AudioIconImage.sprite = (audioOn) ? AudioOnSprite : AudioOffSprite;
-        AudioListener.pause = !audioOn;
+        //audioOn = bl_Utils.PlayerPrefsX.GetBool(KeyMaster.AudioEnable, true);
+        //AudioIconImage.sprite = (audioOn) ? AudioOnSprite : AudioOffSprite;
+        //AudioListener.pause = !audioOn;
 
         MainAnim.gameObject.SetActive(true);
-        MainAnim.SetBool("show", true);
+      //  MainAnim.SetBool("show", true);
     }
 
     public void Share()
@@ -51,16 +63,31 @@ public class bl_GameManager : Singleton<bl_GameManager>
 
     public void OnGameOver()
     {
+        Debug.Log("Thua");
+      
         isPlaying = false;
         PlayButton.SetActive(false);
         MainAnim.gameObject.SetActive(true);
         MainAnim.SetBool("show", true);
         GameOverAnim.gameObject.SetActive(true);
         GameOverAnim.SetBool("show", true);
+        mainMenu.gameObject.SetActive(false);
+        canvasPlayer.gameObject.SetActive(false);
         bl_SpawnerManager.Instance.HideAll();
         bl_ScoreManager.Instance.Reset();
     }
+    public void ShowNotification( float duration = 0.1f)
+    {
+        StartCoroutine(ShowAndHide(0.1f));
+    }
 
+    private IEnumerator ShowAndHide(float duration)
+    {
+
+        notifications.SetActive(true);
+        yield return new WaitForSeconds(1f);
+        notifications.SetActive(false);
+    }
     public void PlayServiceLogin()
     {
         foreach (Button b in PlayServiceButtons)
@@ -71,22 +98,48 @@ public class bl_GameManager : Singleton<bl_GameManager>
         }
     }
 
+
+    public void OpenStore()
+    {
+        store.SetActive(true);
+    }
+
     public void TryAgain()
     {
+        int times = DBManager.GetCurrency("energy");
+        if (times <= 0)
+        {
+            ShowNotification(1f);
+            return;
+        }
+        DBManager.SetCurrency("energy",times -1);
         if (isPlaying) return;
-
+        canvasPlayer.gameObject.SetActive(true);
+        StartCoroutine(WaitAndRestart());
+    }
+    private IEnumerator WaitAndRestart()
+    {
         bl_TimeManager.Instance.SetSlowMotion(false);
         MainAnim.SetBool("show", false);
         StartCoroutine(bl_Utils.AnimatorUtils.WaitAnimationLenghtForDesactive(MainAnim));
+
         GameOverAnim.SetBool("show", false);
         StartCoroutine(bl_Utils.AnimatorUtils.WaitAnimationLenghtForDesactive(GameOverAnim));
-      //  ChangeBackground();
+
+        // ⏳ Chờ 1.5 giây (bạn có thể đổi thành 1.0f hoặc lâu hơn tùy ý)
+        yield return new WaitForSeconds(1.5f);
+
         bl_Planet.Instance.Reset();
         bl_SpawnerManager.Instance.Spawn();
-        foreach (GameObject g in ExtraDefenses) { g.SetActive(true); }
+
+        foreach (GameObject g in ExtraDefenses)
+        {
+            g.SetActive(true);
+        }
 
         isPlaying = true;
     }
+
 
     void ChangeBackground()
     {
