@@ -17,11 +17,15 @@ public class bl_GameManager : Singleton<bl_GameManager>
     [SerializeField] private Button[] PlayServiceButtons;
     [SerializeField] private GameObject[] ExtraDefenses;
     public GameObject mainMenu;
+    public AudioClip backgroundMusicClip;
     public GameObject canvasPlayer;
     public Transform FloatingParent;
     public TextMeshProUGUI playCount;
     public GameObject notifications;
     public GameObject store;
+    public AudioSource audioSource;
+    public AudioClip audioGameOver;
+  
     [Header("Backgrounds")]
     [SerializeField] private SpriteRenderer BackgroundRender;
     [SerializeField] private Color[] BackgroundsColors;
@@ -30,6 +34,7 @@ public class bl_GameManager : Singleton<bl_GameManager>
 
     void Start()
     {
+
         playCount.text = DBManager.GetCurrency("energy").ToString();
         LoadSettings();
         foreach (Button b in PlayServiceButtons)
@@ -64,7 +69,9 @@ public class bl_GameManager : Singleton<bl_GameManager>
     public void OnGameOver()
     {
         Debug.Log("Thua");
-      
+        audioSource.clip = audioGameOver;
+        audioSource.Play();
+        audioSource.loop = false;
         isPlaying = false;
         PlayButton.SetActive(false);
         MainAnim.gameObject.SetActive(true);
@@ -106,12 +113,16 @@ public class bl_GameManager : Singleton<bl_GameManager>
 
     public void TryAgain()
     {
+      
         int times = DBManager.GetCurrency("energy");
         if (times <= 0)
         {
             ShowNotification(1f);
             return;
         }
+        audioSource.clip = backgroundMusicClip;
+        audioSource.Play();
+        audioSource.loop = true;
         DBManager.SetCurrency("energy",times -1);
         if (isPlaying) return;
         canvasPlayer.gameObject.SetActive(true);
