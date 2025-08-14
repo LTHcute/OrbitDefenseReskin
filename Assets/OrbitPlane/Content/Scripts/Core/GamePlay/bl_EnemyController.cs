@@ -10,7 +10,7 @@ using UnityEngine.UI;
 
 public class bl_EnemyController : MonoBehaviour
 {
-    public float Speed = 10;
+    public float Speed =1;
     [SerializeField]private GameObject ParticleHit;
     [SerializeField]private AudioClip[] DestroySound;
     [SerializeField]private AudioClip[] PlanelHitSound;
@@ -24,7 +24,7 @@ public class bl_EnemyController : MonoBehaviour
     void Start()
     {
         Player = GameObject.FindGameObjectWithTag("Player").transform;
-        Speed =  Speed + bl_ScoreManager.Instance.SpeedIncrement;
+        Speed = (Speed + bl_ScoreManager.Instance.SpeedIncrement) * 0.5f;
     }
 
     /// <summary>
@@ -87,7 +87,7 @@ public class bl_EnemyController : MonoBehaviour
         }
         else if(c.transform.parent.GetComponent<bl_AutoRotation>() != null)
         {
-            bl_Shaker.Instance.Do(1);
+          //  bl_Shaker.Instance.Do(1);
             Vector3 mypos = transform.position;
             mypos.z = 0;
             GameObject par = Instantiate(ParticleHit, mypos, Quaternion.identity) as GameObject;
@@ -103,7 +103,7 @@ public class bl_EnemyController : MonoBehaviour
     /// </summary>
     void PlayerHit()
     {
-        bl_Shaker.Instance.Do(0);
+     //   bl_Shaker.Instance.Do(0);
         bl_ScoreManager.Instance.AddScore();
         Vector3 mypos = transform.position;
         mypos.z = 0;

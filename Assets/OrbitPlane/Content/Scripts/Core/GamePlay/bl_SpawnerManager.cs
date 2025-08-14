@@ -11,8 +11,8 @@ using System.Collections;
 public class bl_SpawnerManager : Singleton<bl_SpawnerManager>
 {
     [Header("Settings")]
-    public int PrefabsPoolLenght = 20;
-    public Vector2 SpawnBetween = new Vector2(0.2f, 0.5f);
+    public int PrefabsPoolLenght = 10;
+    public Vector2 SpawnBetween = new Vector2(1.5f,3f);
 
     [Header("References")]
     [SerializeField]private RectTransform[] SpawnerPositions;
